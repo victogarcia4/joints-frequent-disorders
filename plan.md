@@ -1,5 +1,7 @@
 # Common Joint Disorders · Teaching plan
 
+[Open Common Joint Disorders](https://dr-garcia-joint-disorders.netlify.app/) · [GitHub](https://github.com/victogarcia4/joints-frequent-disorders) · [Chapters 7 and 8](https://dr-garcia-bones-and-joints.netlify.app/)
+
 Students will identify the primary tissue involved in eight priority disorders, define 14 related terms and distinguish conditions that alter motion from those that alter alignment.
 
 ## Visual sequence
@@ -185,3 +187,7 @@ The inflamed sleeve is the tendon sheath. This is tenosynovitis, and gliding may
 ## Closing check
 
 Ask students to explain the difference between a ligament sprain and an inflamed tendon. Have them use joint contact to distinguish dislocation from subluxation, then compare a fluid-filled bursa with a tendon sheath.
+
+## Deployment record
+
+Dr. Garcia approved all four Chapter 8 videos on December 15, 2026. Netlify publishes the app directory from the main branch of this GitHub repository. Automatic builds are enabled. The 68 deployed files matched the [application revision](https://github.com/victogarcia4/joints-frequent-disorders/commit/708389931048bd7bb83043cc034f932ff9dd86c6). The server delivered video byte ranges with HTTP 206 and served the English captions as text/vtt.

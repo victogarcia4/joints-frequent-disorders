@@ -1,8 +1,10 @@
 # Common Joint Disorders
 
-BIOL 2401 · Chapter 8 · 03:33 · Local faculty review
+[Open Common Joint Disorders](https://dr-garcia-joint-disorders.netlify.app/) · [GitHub](https://github.com/victogarcia4/joints-frequent-disorders) · [Chapters 7 and 8](https://dr-garcia-bones-and-joints.netlify.app/)
 
-[Open the lesson](app/index.html) · [Descriptive transcript](app/transcript.txt) · [English captions](app/media/English.vtt) · [GitHub destination](https://github.com/victogarcia4/joints-frequent-disorders)
+BIOL 2401 · Chapter 8 · 03:33 · Published lesson
+
+[Open the lesson](app/index.html) · [Descriptive transcript](app/transcript.txt) · [English captions](app/media/English.vtt) · [Repository](https://github.com/victogarcia4/joints-frequent-disorders)
 
 ## Study guide
 
@@ -25,3 +27,7 @@ Course reading · OpenStax, *Anatomy and Physiology 2e*, [9.3](https://openstax.
 Created by Dr. Victor Garcia Martinez, MSN-FNP, RN  
 Associate Professor  
 Lone Star College-North Harris
+
+## Deployment record
+
+Dr. Garcia approved all four Chapter 8 videos on December 15, 2026. Netlify publishes the app directory from the main branch of this GitHub repository. Automatic builds are enabled. The 68 deployed files matched the [application revision](https://github.com/victogarcia4/joints-frequent-disorders/commit/708389931048bd7bb83043cc034f932ff9dd86c6). The server delivered video byte ranges with HTTP 206 and served the English captions as text/vtt.

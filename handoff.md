@@ -1,6 +1,6 @@
 # Common Joint Disorders · Faculty handoff
 
-The fourth Chapter 8 video awaits approval. The local main branch points to [this GitHub destination](https://github.com/victogarcia4/joints-frequent-disorders). No push or Netlify deployment has been made for this lesson.
+[Open Common Joint Disorders](https://dr-garcia-joint-disorders.netlify.app/) · [GitHub](https://github.com/victogarcia4/joints-frequent-disorders) · [Chapters 7 and 8](https://dr-garcia-bones-and-joints.netlify.app/)
 
 Open CH08 Video Review.html in the parent folder, then choose 04 Common Joint Disorders. The local master is Video/Common Joint Disorders.mp4. The 1080p and 720p encodes use H.264 video at 24 fps and AAC audio. Kokoro v1 af_heart narrates in American English. The master includes an English subtitle track, eight chapters and a credits marker.
 
@@ -33,6 +33,8 @@ The supplied laboratory views below show anatomical context. They come from the 
 - 03:08 · Tendinopathy · skeletal_foot_ankle_medial_section_view_set_2.webp
 - 03:22 · Which structure changed? · skeletal_knee_joint_anterior_view.webp
 
-## Before release
+## Deployment record
 
-Review the science, timing, pronunciation, captions and permissions for supplied images. Screen reader and physical device reviews remain open. After explicit approval, set the production return link, retain local navigation, connect the app directory to the main branch on Netlify and update the chapter home with the real site address. Repeat live checks and record the URLs and revisions.
+Dr. Garcia approved all four Chapter 8 videos on December 15, 2026. Netlify publishes the app directory from the main branch of this GitHub repository. Automatic builds are enabled. The 68 deployed files matched the [application revision](https://github.com/victogarcia4/joints-frequent-disorders/commit/708389931048bd7bb83043cc034f932ff9dd86c6). The server delivered video byte ranges with HTTP 206 and served the English captions as text/vtt.
+
+Chrome checks on the public sites covered the eight lessons from the chapter home, playback and chapter seeking, English captions, playback speed, interactive transcripts, audio with still images, the atlas, narrated predictions, quiz scoring, retries and resets. All 22 term links in Common Joint Disorders opened the matching segment. Responsive checks covered 320 to 1366 CSS pixels, text up to 200%, additional spacing, high contrast and reduced motion. Axe-core reported no violations in the tested rule sets on the home and 40 activity views. Automated checks do not establish full accessibility conformance. Physical device and human screen reader reviews remain open.
