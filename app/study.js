@@ -425,7 +425,7 @@ $("condition").onchange = setCase;
 $("reveal").onclick = () => reveal($("effect").hidden);
 setCase();
 
-$("home").hidden=location.protocol!=="file:" && !location.pathname.includes("/joints-frequent-disorders/app/");
+if (location.protocol === "file:" || location.pathname.includes("/joints-frequent-disorders/app/")) $("home").href = $("home").dataset.local;
 
 document.querySelectorAll("[data-shot]").forEach(b=>{
  b.addEventListener("click",()=>{
